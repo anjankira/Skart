@@ -50,7 +50,7 @@ public class CartItem {
 
     // subtotal = product.price × quantity
     public BigDecimal getSubtotal() {
-        if (product == null || product.getPrice() == null || quantity == null) {
+        if ((product == null) || (product.getPrice() == null) || (quantity == null)) {
             return BigDecimal.ZERO;
         }
         return product.getPrice().multiply(BigDecimal.valueOf(quantity));
